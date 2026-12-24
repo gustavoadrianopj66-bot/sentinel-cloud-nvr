@@ -47,7 +47,7 @@ sentinel-cloud-nvr/
 
 1. **Clonar o repositório e dar permissão de execução:**
    ```bash
-   git clone [https://github.com/gustavoadrianopj66-bot/sentinel-cloud-nvr.git](https://github.com/gustavoadrianopj66-bot/sentinel-cloud-nvr.git)
+   git clone https://github.com/gustavoadrianopj66-bot/sentinel-cloud-nvr.git
    cd sentinel-cloud-nvr
    chmod +x scripts/*.sh
    ```
