@@ -1,4 +1,4 @@
-# Smart CCTV Cloud
+# Sentinel Cloud NVR
 
 Sistema automatizado de monitoramento CFTV 24/7 com gravação contínua em blocos de 5 minutos, detecção de movimento por análise de keyframes, organização diária automática no Google Drive e limpeza cíclica de 60 dias com notificação via Telegram.
 
